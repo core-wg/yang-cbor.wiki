@@ -4,7 +4,7 @@ This page details the various specifications that connect YANG, CBOR, and CoAP.
 
 The approved documents specifying YANG-CBOR are:
 
-* RFC9254: Encoding of Data Modeled with YANG in the Concise Binary Object Representation (CBOR)
+* [RFC 9254](https://www.rfc-editor.org/rfc/rfc9254.html): Encoding of Data Modeled with YANG in the Concise Binary Object Representation (CBOR)
 * [draft-ietf-core-sid-24](https://datatracker.ietf.org/doc/draft-ietf-core-sid/) YANG Schema Item iDentifier (YANG SID)
 
 This work has previously occurred in the [CORE WG](https://datatracker.ietf.org/wg/core/documents/) but future work will occur in the [CBOR WG](https://datatracker.ietf.org/wg/cbor/documents/).  This includes:
