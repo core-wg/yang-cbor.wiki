@@ -10,7 +10,7 @@ The approved documents specifying YANG-CBOR are:
 This work has previously occurred in the [CORE WG](https://datatracker.ietf.org/wg/core/documents/) but future work will occur in the [CBOR WG](https://datatracker.ietf.org/wg/cbor/documents/).  This includes:
 
 * [Stand-in Tags for YANG-CBOR](https://datatracker.ietf.org/doc/draft-bormann-cbor-yang-standin/)
-* [Nascent work on representing Metadata Annotations in YANG-CBOR](https://github.com/cabo/yang-metadata)
+* [Nascent work on representing Metadata Annotations in YANG-CBOR](https://datatracker.ietf.org/doc/draft-bormann-cbor-yang-metadata/)
 
 ## CORECONF
 
