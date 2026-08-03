@@ -35,3 +35,6 @@ Add example SID Files with 'annotation'-typed SID assignments.
 ## Idea: CORECONF Datastores with Atomicity Support
 
 ## Idea: CORECONF Data Tree Instance Discovery Extension
+
+## TODO: Write a draft for YANG Schema Mounts
+We lack rules how to encode YANG Schema mount node paths using SIDs.
